@@ -1,0 +1,1016 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px Times; color: #fbfbfb; -webkit-text-stroke: #fbfbfb; background-color: #171717}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px Times; color: #fbfbfb; -webkit-text-stroke: #fbfbfb; background-color: #171717; min-height: 19.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">```html</span></p>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;Adventure Keynote&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: Arial, sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 1200px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0 auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #f0f8ff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>animation: backgroundPulse 10s infinite alternate;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@keyframes backgroundPulse {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>0% { background-color: #f0f8ff; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>100% { background-color: #e6e6fa; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h1 { font-size: 3rem; color: #ff4500; animation: fadeIn 2s; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h2 { font-size: 2.5rem; color: #32cd32; animation: fadeIn 2s; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h3 { font-size: 2rem; color: #1e90ff; animation: fadeIn 2s; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@keyframes fadeIn {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>from { opacity: 0; transform: translateY(-20px); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>to { opacity: 1; transform: translateY(0); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.section {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 30px 0;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 30px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(#fff, #f0fff0);<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 12px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 8px rgba(0,0,0,0.1);<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: transform 0.3s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.section:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.02);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question, .challenge {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 20px 0;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.draggable {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 2px solid #ccc;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.8rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-height: 60px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-width: 200px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.5;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: move;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>touch-action: manipulation;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #e3f2fd;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: background 0.3s, transform 0.3s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.droppable {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: inline-block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 2px dashed #ccc;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.8rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-height: 60px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-width: 200px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.5;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>touch-action: manipulation;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #e0f7fa;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: background 0.3s, transform 0.3s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.draggable:hover, .droppable:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #bbdefb;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: rotate(2deg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.correct { background: #90ee90; animation: bounce 0.5s; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.incorrect { background: #ff6347; animation: shake 0.5s; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@keyframes bounce {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>0%, 100% { transform: translateY(0); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>50% { transform: translateY(-10px); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@keyframes shake {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>0%, 100% { transform: translateX(0); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>25% { transform: translateX(-5px); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>75% { transform: translateX(5px); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>button {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px 30px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #ffd700;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #000;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: none;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 8px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-width: 150px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-height: 60px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: background 0.3s, transform 0.3s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>touch-action: manipulation;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>button:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #ffa500;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>button:disabled {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #ccc;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: not-allowed;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.score {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: bold;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #ff00ff;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.6rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ul {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>list-style: none;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>label {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.6rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: block;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #4b0082;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>input[type="radio"] {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.5);<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-right: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 30px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 30px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>touch-action: manipulation;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>input[type="text"] {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 300px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 5px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>touch-action: manipulation;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>textarea {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 5px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 500px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 150px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>touch-action: manipulation;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.feedback {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 10px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 5px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: none;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.correct-feedback { background: #90ee90; color: #006400; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.incorrect-feedback { background: #ff6347; color: #fff; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.meaning-item { display: flex; align-items: center; justify-content: center; margin: 10px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.meaning-text { margin-right: 10px; font-size: 1.8rem; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.reveal-button {<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 10px 20px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-width: 100px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-height: 50px;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.hidden { display: none; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;audio id="correct-sound" src="https://orangefreesounds.com/wp-content/uploads/2021/04/Correct-answer-ding-sound-effect.mp3" preload="auto"&gt;&lt;/audio&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;audio id="wrong-sound" src="https://orangefreesounds.com/wp-content/uploads/2014/08/Wrong-answer-sound-effect.mp3" preload="auto"&gt;&lt;/audio&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h1&gt;🌟 WE HAD AN ADVENTURE! 🌟&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;An Interactive English Learning Experience&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Get ready for games, stories, and fun activities!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;🎮 📚 🎵 🏆&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🎯 What We'll Learn Today&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;📖 Reading &amp; Listening&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Understand adventure stories&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Answer comprehension questions&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Practice active listening&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;📝 Grammar Focus&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Past simple vs Past continuous&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Positive forms and usage&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Time expressions&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;💬 Speaking &amp; Vocabulary&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Adventure vocabulary&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Story telling&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Past tense conversations&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="vocab-teaching"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;📚 Vocabulary Teaching&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Learn adventure words! Tap the "Reveal Meaning" button to see each word's definition.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Journey &lt;button class="reveal-button" onclick="revealMeaning('Journey', 'A trip from one place to another')"&gt;Reveal Meaning&lt;/button&gt; &lt;span id="meaning-Journey" class="hidden"&gt;&lt;/span&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Explore &lt;button class="reveal-button" onclick="revealMeaning('Explore', 'To travel around a place to learn about it')"&gt;Reveal Meaning&lt;/button&gt; &lt;span id="meaning-Explore" class="hidden"&gt;&lt;/span&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Discover &lt;button class="reveal-button" onclick="revealMeaning('Discover', 'To find something for the first time')"&gt;Reveal Meaning&lt;/button&gt; &lt;span id="meaning-Discover" class="hidden"&gt;&lt;/span&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Challenge &lt;button class="reveal-button" onclick="revealMeaning('Challenge', 'Something difficult that tests your skills')"&gt;Reveal Meaning&lt;/button&gt; &lt;span id="meaning-Challenge" class="hidden"&gt;&lt;/span&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;Experience &lt;button class="reveal-button" onclick="revealMeaning('Experience', 'Something that happens to you')"&gt;Reveal Meaning&lt;/button&gt; &lt;span id="meaning-Experience" class="hidden"&gt;&lt;/span&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="vocab-challenge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🎮 Vocabulary Challenge&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Drag the adventure words to the empty cards next to their meanings!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Adventure Words&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Journey"&gt;Journey&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Explore"&gt;Explore&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Discover"&gt;Discover&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Challenge"&gt;Challenge&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Experience"&gt;Experience&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Meanings&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;A trip from one place to another&lt;/span&gt;&lt;div class="droppable" data-meaning="A trip from one place to another"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;To travel around a place to learn about it&lt;/span&gt;&lt;div class="droppable" data-meaning="To travel around a place to learn about it"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;To find something for the first time&lt;/span&gt;&lt;div class="droppable" data-meaning="To find something for the first time"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;Something difficult that tests your skills&lt;/span&gt;&lt;div class="droppable" data-meaning="Something difficult that tests your skills"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;Something that happens to you&lt;/span&gt;&lt;div class="droppable" data-meaning="Something that happens to you"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Score: &lt;span id="vocab-score"&gt;0&lt;/span&gt;/5&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="grammar-teaching"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;📝 Grammar Teaching&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Learn Past Simple (completed actions, e.g., "I walked") vs. Past Continuous (ongoing actions, e.g., "I was walking"). Try this example:&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;I _____ (walk) when I _____ (see) a bird.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;label&gt;&lt;input type="radio" name="grammar-teach-q" value="was walking / saw"&gt;was walking / saw&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;label&gt;&lt;input type="radio" name="grammar-teach-q" value="walked / saw"&gt;walked / saw&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;label&gt;&lt;input type="radio" name="grammar-teach-q" value="was walking / was seeing"&gt;was walking / was seeing&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkGrammarTeach()"&gt;Check&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="grammar-teach-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="grammar-detective"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🎯 Grammar Detective&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Choose the correct past tense form!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="question" id="grammar-question-container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Questions loaded dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="grammar-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkGrammarAnswer()" id="grammar-submit"&gt;Submit&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="nextGrammarQuestion()" id="grammar-next" disabled&gt;Next Question&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Question &lt;span id="grammar-current"&gt;1&lt;/span&gt;/5 | Score: &lt;span id="grammar-score"&gt;0&lt;/span&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="reading-listening-teaching"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;📖 Reading &amp; Listening Teaching&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Learn to find key details in stories. Read this: "While hiking, we found a cave." What did they find?&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;label&gt;&lt;input type="radio" name="read-listen-teach-q" value="A cave"&gt;A cave&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;label&gt;&lt;input type="radio" name="read-listen-teach-q" value="A river"&gt;A river&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;label&gt;&lt;input type="radio" name="read-listen-teach-q" value="A tree"&gt;A tree&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkReadListenTeach()"&gt;Check&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="read-listen-teach-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="listening-adventure"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🎵 Listening Adventure&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Listen carefully and answer the questions!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p id="listening-text"&gt;"Last weekend, I went on an incredible adventure with my friends. We were hiking in the mountains when suddenly we discovered a hidden cave. While we were exploring the cave, we found ancient drawings on the walls. We were so excited that we took many pictures. When we returned to the village, everyone was amazed by our discovery!"&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="question" id="listening-question-container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Questions loaded dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="listening-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkListeningAnswer()" id="listening-submit"&gt;Submit&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="nextListeningQuestion()" id="listening-next" disabled&gt;Next Question&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Question &lt;span id="listening-current"&gt;1&lt;/span&gt;/4 | Score: &lt;span id="listening-score"&gt;0&lt;/span&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="reading-challenge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;📖 Reading Challenge&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Read about Danny's adventure and answer the questions!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Danny's Mountain Adventure&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;Danny was excited about his first mountain climbing experience. He started early in the morning when the sun was rising. While he was climbing, he met other adventurers who were also enjoying the beautiful scenery. At the peak, Danny discovered an amazing view of the valley below. He was taking photos when suddenly it started to rain. Although he got wet, Danny felt proud of his achievement. This adventure changed his life forever.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="question" id="reading-question-container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Questions loaded dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="reading-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkReadingAnswer()" id="reading-submit"&gt;Submit&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="nextReadingQuestion()" id="reading-next" disabled&gt;Next Question&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Question &lt;span id="reading-current"&gt;1&lt;/span&gt;/4 | Score: &lt;span id="reading-score"&gt;0&lt;/span&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="speaking-teaching"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🎤 Speaking Teaching&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Learn to tell stories using past tenses and time expressions. Tap a prompt to see a sentence starter!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button class="reveal-button" onclick="revealPrompt('Last summer, I was walking in the park when...')"&gt;Prompt 1&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button class="reveal-button" onclick="revealPrompt('While I was traveling to school, something amazing happened...')"&gt;Prompt 2&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button class="reveal-button" onclick="revealPrompt('During my holiday, I discovered...')"&gt;Prompt 3&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="speaking-prompt" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="speaking-time"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🎤 Speaking Time!&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Practice telling your own adventure story!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Story Starters - Choose one and tell your story!&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;"Last summer, I was walking in the park when..."&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;"While I was traveling to school, something amazing happened..."&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;"I was reading a book when suddenly..."&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;"During my holiday, I discovered..."&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;💡 Remember to use:&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;✓ Past Simple: "I went, I saw, I discovered"&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;✓ Past Continuous: "I was walking, while I was..."&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;✓ Time expressions: "suddenly, then, finally"&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;✓ Adventure vocabulary: journey, explore, discover&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="story-sequencing"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;📚 Story Sequencing&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Drag the story parts to put them in the correct order!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Story Parts (Drag these)&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-order="1"&gt;Last summer, my family decided to go on a camping adventure.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-order="2"&gt;We hiked through the forest and discovered a beautiful waterfall.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-order="3"&gt;Finally, we returned home with amazing memories and photos.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-order="4"&gt;We were telling stories about our adventure for weeks.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Correct Order (Drop here)&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="droppable" data-correct-order="1"&gt;1. Beginning&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="droppable" data-correct-order="2"&gt;2. Middle&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="droppable" data-correct-order="3"&gt;3. Ending&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="droppable" data-correct-order="4"&gt;4. Conclusion&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Score: &lt;span id="story-score"&gt;0&lt;/span&gt;/4&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="time-expressions-match"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;⏰ Time Expressions Matching&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Drag the time expressions to the empty cards next to their uses!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Time Expressions&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Suddenly"&gt;Suddenly&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Then"&gt;Then&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="Finally"&gt;Finally&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="draggable" draggable="true" data-word="While"&gt;While&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Uses&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;Unexpected event&lt;/span&gt;&lt;div class="droppable" data-meaning="Unexpected event"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;Next in sequence&lt;/span&gt;&lt;div class="droppable" data-meaning="Next in sequence"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;End of story&lt;/span&gt;&lt;div class="droppable" data-meaning="End of story"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li class="meaning-item"&gt;&lt;span class="meaning-text"&gt;During an action&lt;/span&gt;&lt;div class="droppable" data-meaning="During an action"&gt;&lt;/div&gt;&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Score: &lt;span id="time-score"&gt;0&lt;/span&gt;/4&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="vocab-fill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🧩 Vocabulary Fill in the Blanks&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Fill in the blanks with adventure vocabulary!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="challenge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;We went on a long _____ through the mountains.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;input type="text" id="vocab-fill-input" placeholder="Enter word"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="checkVocabFill()"&gt;Check&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="vocab-fill-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="group-discussion"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;👥 Group Discussion&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Discuss your favorite adventure story in groups using past tenses. 15 minutes!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Questions:&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;What was the story about?&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;What happened suddenly?&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;li&gt;How did it end?&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="adventure-trivia"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🏅 Adventure Trivia&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Test your knowledge with trivia questions about adventures and grammar!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="question" id="trivia-question-container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Questions loaded dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="trivia-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkTriviaAnswer()" id="trivia-submit"&gt;Submit&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="nextTriviaQuestion()" id="trivia-next" disabled&gt;Next Question&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Question &lt;span id="trivia-current"&gt;1&lt;/span&gt;/5 | Score: &lt;span id="trivia-score"&gt;0&lt;/span&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section" id="ultimate-challenge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🏆 Ultimate Adventure Challenge!&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Complete sentences with the correct past tense forms!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="challenge" id="ultimate-question-container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Challenges loaded dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="ultimate-feedback" class="feedback"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkUltimateAnswer()" id="ultimate-submit"&gt;Submit&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="nextUltimateChallenge()" id="ultimate-next" disabled&gt;Next Challenge&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Challenge &lt;span id="ultimate-current"&gt;1&lt;/span&gt;/5 | Score: &lt;span id="ultimate-score"&gt;0&lt;/span&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2&gt;🎉 Congratulations! 🎉&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;You've completed your English adventure!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;✅ Vocabulary mastered&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;✅ Grammar practiced&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;✅ Stories understood&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;✅ Speaking improved&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;🌟 🏆 📚 🎊&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Total Score: &lt;span id="total-score"&gt;0&lt;/span&gt; points!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="resetAdventure()"&gt;Start New Adventure&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="prevSection()"&gt;◀ Previous&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="nextSection()"&gt;Next ▶&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p id="nav-page"&gt;1 / 17&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="score"&gt;Score: &lt;span id="global-score"&gt;0&lt;/span&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let vocabScore = 0, grammarScore = 0, storyScore = 0, listeningScore = 0, readingScore = 0, ultimateScore = 0, timeScore = 0, triviaScore = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentSection = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const sections = document.querySelectorAll('.section');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Audio</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const correctSound = document.getElementById('correct-sound');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const wrongSound = document.getElementById('wrong-sound');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Grammar Questions</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const grammarQuestions = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'I _____ (walk) in the forest when I _____ (see) a beautiful bird.', options: ['was walking / saw', 'walked / was seeing', 'was walking / was seeing', 'walked / saw'], correct: 'was walking / saw' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'She _____ (read) a book while it _____ (rain) outside.', options: ['read / rained', 'was reading / rained', 'was reading / was raining', 'read / was raining'], correct: 'was reading / was raining' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'They _____ (play) football when the coach _____ (arrive).', options: ['played / arrived', 'were playing / arrived', 'were playing / was arriving', 'played / was arriving'], correct: 'were playing / arrived' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'He _____ (sleep) soundly when the phone _____ (ring).', options: ['slept / rang', 'was sleeping / rang', 'was sleeping / was ringing', 'slept / was ringing'], correct: 'was sleeping / rang' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'We _____ (eat) dinner when the power _____ (go) out.', options: ['ate / went', 'were eating / went', 'were eating / was going', 'ate / was going'], correct: 'were eating / went' }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentGrammar = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Listening Questions</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const listeningQuestions = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'What did they discover while hiking?', options: ['A waterfall', 'A hidden cave', 'A village', 'A mountain peak'], correct: 'A hidden cave' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'Where were they hiking?', options: ['In the forest', 'In the mountains', 'In the desert', 'By the sea'], correct: 'In the mountains' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'What did they find in the cave?', options: ['Treasure', 'Ancient drawings', 'Animals', 'Water'], correct: 'Ancient drawings' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'How did they feel about the discovery?', options: ['Scared', 'Bored', 'Excited', 'Tired'], correct: 'Excited' }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentListening = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Reading Questions</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const readingQuestions = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'When did Danny start climbing?', options: ['Early in the morning', 'At noon', 'In the evening', 'At night'], correct: 'Early in the morning' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'What did Danny meet while climbing?', options: ['Animals', 'Other adventurers', 'A waterfall', 'Rain'], correct: 'Other adventurers' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'What happened at the peak?', options: ['He fell', 'He discovered a view', 'He ate lunch', 'He slept'], correct: 'He discovered a view' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'What happened while taking photos?', options: ['It started to rain', 'He met friends', 'The sun set', 'He found treasure'], correct: 'It started to rain' }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentReading = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Ultimate Questions</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const ultimateQuestions = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'I _____ (walk) in the forest when I _____ (see) a beautiful bird.', options: ['was walking / saw', 'walked / was seeing', 'was walking / was seeing', 'walked / saw'], correct: 'was walking / saw' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'The kids _____ (play) outside while their parents _____ (cook) dinner.', options: ['played / cooked', 'were playing / cooked', 'were playing / were cooking', 'played / were cooking'], correct: 'were playing / were cooking' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'She _____ (drive) to work when she _____ (hear) the news on the radio.', options: ['drove / heard', 'was driving / heard', 'was driving / was hearing', 'drove / was hearing'], correct: 'was driving / heard' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'We _____ (watch) a movie when suddenly the lights _____ (go) out.', options: ['watched / went', 'were watching / went', 'were watching / were going', 'watched / were going'], correct: 'were watching / went' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'He _____ (run) in the park when he _____ (meet) an old friend.', options: ['ran / met', 'was running / met', 'was running / was meeting', 'ran / was meeting'], correct: 'was running / met' }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentUltimate = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Trivia Questions</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const triviaQuestions = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'What is an adventure?', options: ['A boring day', 'An exciting experience', 'A meal', 'A book'], correct: 'An exciting experience' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'Which word means to find something new?', options: ['Journey', 'Explore', 'Discover', 'Challenge'], correct: 'Discover' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'Past simple of "go":', options: ['Goed', 'Went', 'Going', 'Goes'], correct: 'Went' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'What is past continuous?', options: ['Action in past', 'Ongoing action in past', 'Future action', 'Present action'], correct: 'Ongoing action in past' },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ question: 'Example time expression:', options: ['Suddenly', 'Tomorrow', 'Now', 'Never'], correct: 'Suddenly' }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentTrivia = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Initialize drag-and-drop</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const draggables = document.querySelectorAll('.draggable');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const droppables = document.querySelectorAll('.droppable');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let draggedItem = null;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>draggables.forEach(item =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>item.addEventListener('dragstart', () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>draggedItem = item;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>setTimeout(() =&gt; item.style.display = 'none', 0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>item.addEventListener('dragend', () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>draggedItem.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>draggedItem = null;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>item.addEventListener('touchstart', (e) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>draggedItem = item;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>e.preventDefault();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item.style.opacity = '0.5';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>item.addEventListener('touchmove', (e) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>e.preventDefault();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const touch = e.touches[0];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item.style.position = 'absolute';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item.style.left = `${touch.pageX - item.offsetWidth / 2}px`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item.style.top = `${touch.pageY - item.offsetHeight / 2}px`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>item.addEventListener('touchend', (e) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item.style.opacity = '1';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item.style.position = 'static';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const touch = e.changedTouches[0];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const drop = document.elementFromPoint(touch.clientX, touch.clientY);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (drop &amp;&amp; drop.classList.contains('droppable') &amp;&amp; drop.children.length === 0) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.appendChild(draggedItem);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>checkDrop(drop);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>draggedItem = null;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>droppables.forEach(drop =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>drop.addEventListener('dragover', e =&gt; e.preventDefault());</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>drop.addEventListener('drop', () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (drop.children.length === 0) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.appendChild(draggedItem);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>checkDrop(drop);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkDrop(drop) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sectionId = drop.closest('.section').id;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const word = draggedItem.dataset.word;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const meaning = drop.dataset.meaning;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (sectionId === 'vocab-challenge') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const correctPairs = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Journey': 'A trip from one place to another',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Explore': 'To travel around a place to learn about it',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Discover': 'To find something for the first time',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Challenge': 'Something difficult that tests your skills',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Experience': 'Something that happens to you'</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>};</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (correctPairs[word] === meaning) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>vocabScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.classList.add('correct');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.classList.add('incorrect');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('vocab-score').textContent = vocabScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else if (sectionId === 'time-expressions-match') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const correctPairs = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Suddenly': 'Unexpected event',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Then': 'Next in sequence',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'Finally': 'End of story',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>'While': 'During an action'</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>};</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (correctPairs[word] === meaning) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>timeScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.classList.add('correct');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.classList.add('incorrect');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('time-score').textContent = timeScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else if (sectionId === 'story-sequencing') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const order = draggedItem.dataset.order;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const correctOrder = drop.dataset.correctOrder;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (order === correctOrder) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>storyScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.classList.add('correct');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>drop.classList.add('incorrect');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('story-score').textContent = storyScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>updateTotalScore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function revealMeaning(word, meaning) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const element = document.getElementById(`meaning-${word}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>element.textContent = meaning;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>element.style.display = 'inline';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>element.className = 'correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkGrammarTeach() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const selected = document.querySelector('input[name="grammar-teach-q"]:checked');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('grammar-teach-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (selected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (selected.value === 'was walking / saw') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Correct! Past continuous for ongoing action, past simple for completed action.';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Incorrect. The answer is: was walking / saw';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Please select an answer!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkReadListenTeach() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const selected = document.querySelector('input[name="read-listen-teach-q"]:checked');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('read-listen-teach-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (selected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (selected.value === 'A cave') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Correct! You found the key detail!';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Incorrect. The answer is: A cave';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Please select an answer!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function revealPrompt(prompt) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const element = document.getElementById('speaking-prompt');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>element.textContent = prompt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>element.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>element.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function loadGrammarQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const q = grammarQuestions[currentGrammar];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('grammar-question-container');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p&gt;${q.question}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>${q.options.map(opt =&gt; `&lt;label&gt;&lt;input type="radio" name="grammar-q" value="${opt}"&gt;${opt}&lt;/label&gt;&lt;br&gt;`).join('')}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('grammar-feedback').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('grammar-next').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('grammar-submit').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkGrammarAnswer() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const selected = document.querySelector('input[name="grammar-q"]:checked');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('grammar-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (selected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (selected.value === grammarQuestions[currentGrammar].correct) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>grammarScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Correct! Well done!';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = `Incorrect. The correct answer is: ${grammarQuestions[currentGrammar].correct}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('grammar-score').textContent = grammarScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('grammar-next').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('grammar-submit').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateTotalScore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Please select an answer!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function nextGrammarQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentGrammar++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (currentGrammar &lt; grammarQuestions.length) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>loadGrammarQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('grammar-current').textContent = currentGrammar + 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Grammar Detective complete!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function loadListeningQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const q = listeningQuestions[currentListening];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('listening-question-container');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p&gt;${q.question}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>${q.options.map(opt =&gt; `&lt;label&gt;&lt;input type="radio" name="listening-q" value="${opt}"&gt;${opt}&lt;/label&gt;&lt;br&gt;`).join('')}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('listening-feedback').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('listening-next').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('listening-submit').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkListeningAnswer() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const selected = document.querySelector('input[name="listening-q"]:checked');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('listening-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (selected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (selected.value === listeningQuestions[currentListening].correct) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>listeningScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Correct!';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = `Incorrect. The answer is: ${listeningQuestions[currentListening].correct}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('listening-score').textContent = listeningScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('listening-next').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('listening-submit').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateTotalScore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Please select an answer!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function nextListeningQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentListening++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (currentListening &lt; listeningQuestions.length) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>loadListeningQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('listening-current').textContent = currentListening + 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Listening Adventure complete!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function loadReadingQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const q = readingQuestions[currentReading];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('reading-question-container');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p&gt;${q.question}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>${q.options.map(opt =&gt; `&lt;label&gt;&lt;input type="radio" name="reading-q" value="${opt}"&gt;${opt}&lt;/label&gt;&lt;br&gt;`).join('')}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('reading-feedback').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('reading-next').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('reading-submit').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkReadingAnswer() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const selected = document.querySelector('input[name="reading-q"]:checked');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('reading-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (selected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (selected.value === readingQuestions[currentReading].correct) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>readingScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Correct!';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = `Incorrect. The answer is: ${readingQuestions[currentReading].correct}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('reading-score').textContent = readingScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('reading-next').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('reading-submit').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateTotalScore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Please select an answer!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function nextReadingQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentReading++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (currentReading &lt; readingQuestions.length) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>loadReadingQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('reading-current').textContent = currentReading + 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Reading Challenge complete!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function loadUltimateQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const q = ultimateQuestions[currentUltimate];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('ultimate-question-container');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p&gt;${q.question}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>${q.options.map(opt =&gt; `&lt;label&gt;&lt;input type="radio" name="ultimate-q" value="${opt}"&gt;${opt}&lt;/label&gt;&lt;br&gt;`).join('')}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('ultimate-feedback').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('ultimate-next').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('ultimate-submit').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkUltimateAnswer() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const selected = document.querySelector('input[name="ultimate-q"]:checked');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('ultimate-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (selected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (selected.value === ultimateQuestions[currentUltimate].correct) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>ultimateScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Correct! Great job!';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = `Incorrect. The correct answer is: ${ultimateQuestions[currentUltimate].correct}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('ultimate-score').textContent = ultimateScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('ultimate-next').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('ultimate-submit').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateTotalScore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Please select an answer!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function nextUltimateChallenge() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentUltimate++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (currentUltimate &lt; ultimateQuestions.length) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>loadUltimateQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('ultimate-current').textContent = currentUltimate + 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Ultimate Challenge complete!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function loadTriviaQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const q = triviaQuestions[currentTrivia];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('trivia-question-container');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p&gt;${q.question}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>${q.options.map(opt =&gt; `&lt;label&gt;&lt;input type="radio" name="trivia-q" value="${opt}"&gt;${opt}&lt;/label&gt;&lt;br&gt;`).join('')}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('trivia-feedback').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('trivia-next').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('trivia-submit').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkTriviaAnswer() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const selected = document.querySelector('input[name="trivia-q"]:checked');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('trivia-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (selected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (selected.value === triviaQuestions[currentTrivia].correct) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>triviaScore++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = 'Correct!';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.textContent = `Incorrect. The answer is: ${triviaQuestions[currentTrivia].correct}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('trivia-score').textContent = triviaScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('trivia-next').disabled = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('trivia-submit').disabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateTotalScore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Please select an answer!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function nextTriviaQuestion() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentTrivia++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (currentTrivia &lt; triviaQuestions.length) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>loadTriviaQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('trivia-current').textContent = currentTrivia + 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>alert('Adventure Trivia complete!');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function checkVocabFill() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const input = document.getElementById('vocab-fill-input').value.trim().toLowerCase();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const correct = 'journey';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const feedback = document.getElementById('vocab-fill-feedback');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (input === correct) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.textContent = 'Correct!';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.className = 'feedback correct-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>correctSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.textContent = 'Incorrect. Correct is: journey';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>feedback.className = 'feedback incorrect-feedback';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>wrongSound.play().catch(() =&gt; {});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>feedback.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function updateTotalScore() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const total = vocabScore + grammarScore + storyScore + listeningScore + readingScore + ultimateScore + timeScore + triviaScore;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('total-score').textContent = total;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('global-score').textContent = total;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function prevSection() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (currentSection &gt; 0) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>sections[currentSection].style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>currentSection--;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>sections[currentSection].style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateNavigation();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function nextSection() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (currentSection &lt; sections.length - 1) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>sections[currentSection].style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>currentSection++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>sections[currentSection].style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateNavigation();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function updateNavigation() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('nav-page').textContent = `${currentSection + 1} / ${sections.length}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function resetAdventure() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>vocabScore = grammarScore = storyScore = listeningScore = readingScore = ultimateScore = timeScore = triviaScore = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentGrammar = currentListening = currentReading = currentUltimate = currentTrivia = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.score span').forEach(span =&gt; span.textContent = '0');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.droppable').forEach(drop =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>drop.innerHTML = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>drop.classList.remove('correct', 'incorrect');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('input[type="radio"]').forEach(input =&gt; input.checked = false);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.feedback').forEach(fb =&gt; fb.style.display = 'none');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('button[id$="-submit"]').forEach(btn =&gt; btn.disabled = false);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('button[id$="-next"]').forEach(btn =&gt; btn.disabled = true);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('vocab-fill-input').value = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.hidden').forEach(el =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>el.style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>el.className = 'hidden';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>sections.forEach(section =&gt; section.style.display = 'none');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentSection = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>sections[currentSection].style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>loadAllQuestions();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>updateNavigation();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function loadAllQuestions() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>loadGrammarQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>loadListeningQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>loadReadingQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>loadUltimateQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>loadTriviaQuestion();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Initialize</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>sections.forEach((section, index) =&gt; section.style.display = index === 0 ? 'block' : 'none');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>loadAllQuestions();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>updateNavigation();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+<p class="p1"><span class="s1">```</span></p>
+</body>
+</html>
